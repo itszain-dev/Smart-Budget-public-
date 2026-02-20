@@ -1,0 +1,80 @@
+/* Override react-toastify default styles for better text visibility */
+
+/* Light mode toast text - VERY AGGRESSIVE OVERRIDES */
+.Toastify__toast-theme--light,
+.Toastify__toast-theme--light .Toastify__toast-body,
+.Toastify__toast-theme--light .Toastify__toast-body > div,
+.Toastify__toast-theme--light .Toastify__toast-body div {
+  color: #111827 !important;
+}
+
+/* Dark mode toast text - VERY AGGRESSIVE OVERRIDES */
+.Toastify__toast-theme--dark,
+.Toastify__toast-theme--dark .Toastify__toast-body,
+.Toastify__toast-theme--dark .Toastify__toast-body > div,
+.Toastify__toast-theme--dark .Toastify__toast-body div,
+.dark .Toastify__toast,
+.dark .Toastify__toast-body,
+.dark .Toastify__toast-body > div,
+.dark .Toastify__toast-body div {
+  color: #F9FAFB !important;
+}
+
+/* Override for all toast types in light mode */
+.Toastify__toast--success,
+.Toastify__toast--error,
+.Toastify__toast--warning,
+.Toastify__toast--info {
+  color: #111827 !important;
+}
+
+.Toastify__toast--success .Toastify__toast-body,
+.Toastify__toast--error .Toastify__toast-body,
+.Toastify__toast--warning .Toastify__toast-body,
+.Toastify__toast--info .Toastify__toast-body {
+  color: #111827 !important;
+}
+
+/* Override for all toast types in dark mode */
+.dark .Toastify__toast--success,
+.dark .Toastify__toast--error,
+.dark .Toastify__toast--warning,
+.dark .Toastify__toast--info {
+  color: #F9FAFB !important;
+}
+
+.dark .Toastify__toast--success .Toastify__toast-body,
+.dark .Toastify__toast--error .Toastify__toast-body,
+.dark .Toastify__toast--warning .Toastify__toast-body,
+.dark .Toastify__toast--info .Toastify__toast-body {
+  color: #F9FAFB !important;
+}
+
+/* Ensure ALL text elements inside toast have proper color */
+.Toastify__toast * {
+  color: inherit !important;
+}
+
+/* Close button visibility */
+.Toastify__toast-theme--light .Toastify__close-button,
+.Toastify__close-button {
+  color: #6B7280 !important;
+  opacity: 0.8 !important;
+}
+
+.Toastify__toast-theme--light .Toastify__close-button:hover {
+  opacity: 1 !important;
+  color: #111827 !important;
+}
+
+.Toastify__toast-theme--dark .Toastify__close-button,
+.dark .Toastify__close-button {
+  color: #9CA3AF !important;
+  opacity: 0.8 !important;
+}
+
+.Toastify__toast-theme--dark .Toastify__close-button:hover,
+.dark .Toastify__close-button:hover {
+  opacity: 1 !important;
+  color: #F9FAFB !important;
+}

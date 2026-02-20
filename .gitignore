@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/ [cite: 154]
+
+# Environment Variables (Keep your MongoDB URI & JWT Secrets safe!)
+.env 
+.env.local
+
+# Production Builds
+dist/
+build/ 
+.vercel/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Project-Specific Exports
+*.pdf 
+*.xlsx
